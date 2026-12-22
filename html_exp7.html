@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Navigation Menu</title>
+  <style>
+    /* Block Example */
+    header {
+      display: block;
+      background: lightgray;
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* Inline Example */
+    header span {
+      display: inline;
+      color: red;
+    }
+
+    /* Inline-block Navigation */
+    .inline-block-menu ul {
+      list-style: none;
+      padding: 0;
+      font-size: 0; /* Fixes phantom whitespace between inline-block items */
+    }
+
+    .inline-block-menu li {
+      display: inline-block;
+      margin-right: 10px;
+      font-size: 16px;
+    }
+
+    .inline-block-menu a {
+      display: inline-block; /* Fixes padding bleed on inline links */
+      text-decoration: none;
+      padding: 5px 10px;
+      background: lightblue;
+      color: black;
+    }
+
+    /* Float Navigation */
+    .float-menu ul {
+      list-style: none;
+      padding: 0;
+      display: flow-root; /* Self-clears floated <li> elements */
+    }
+
+    .float-menu li {
+      float: left;
+      margin-right: 10px;
+    }
+
+    .float-menu a {
+      display: inline-block; /* Fixes padding bleed on inline links */
+      text-decoration: none;
+      padding: 5px 10px;
+      background: lightgreen;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Block Example -->
+  <header>
+    My <span>Website</span> Navigation
+  </header>
+
+  <!-- Inline-block Example -->
+  <nav class="inline-block-menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Float + Clear Example -->
+  <nav class="float-menu">
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Profile</a></li>
+      <li><a href="#">Messages</a></li>
+      <li><a href="#">Logout</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
